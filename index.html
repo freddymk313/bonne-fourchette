@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>La Bonne Fourchette | Restaurant Gastronomique Lubumbashi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f4f0e9",
+                    "background": "#fdf9f2",
+                    "outline": "#727973",
+                    "tertiary-fixed-dim": "#c8c6c3",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#ebe8e1",
+                    "outline-variant": "#c1c8c1",
+                    "inverse-primary": "#a9d0b6",
+                    "tertiary-container": "#363634",
+                    "on-tertiary-fixed": "#1b1c1a",
+                    "on-background": "#1c1c18",
+                    "surface-tint": "#426651",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e6e2db",
+                    "on-surface-variant": "#414843",
+                    "inverse-surface": "#31302c",
+                    "secondary-container": "#ffc641",
+                    "primary-fixed": "#c4ecd2",
+                    "on-tertiary-container": "#a09f9c",
+                    "on-primary-container": "#82a890",
+                    "primary-fixed-dim": "#a9d0b6",
+                    "surface-container-highest": "#e6e2db",
+                    "surface-container": "#f1ede6",
+                    "secondary-fixed": "#ffdfa0",
+                    "tertiary": "#21211f",
+                    "secondary": "#795900",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1c1c18",
+                    "on-secondary-fixed": "#261a00",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-primary-fixed": "#002112",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f7f3ec",
+                    "surface-bright": "#fdf9f2",
+                    "tertiary-fixed": "#e5e2df",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dddad3",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#2b4e3b",
+                    "primary": "#022717",
+                    "surface": "#fdf9f2",
+                    "secondary-fixed-dim": "#f6be39",
+                    "on-secondary-container": "#715300",
+                    "primary-container": "#1a3d2b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Inter", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(44, 44, 42, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- 1. Sticky Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl transition-all duration-300">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1a3d2b] dark:text-[#faf6ef] text-3xl" data-icon="restaurant">restaurant</span>
+<span class="text-2xl font-serif text-[#1a3d2b] dark:text-[#faf6ef] italic tracking-tight">La Bonne Fourchette</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#d4a017] border-b-2 border-[#d4a017] pb-1 text-sm font-medium tracking-wide" href="#accueil">Accueil</a>
+<a class="text-[#1a3d2b] dark:text-[#faf6ef] hover:text-[#d4a017] transition-colors text-sm font-medium tracking-wide" href="#menu">Menu</a>
+<a class="text-[#1a3d2b] dark:text-[#faf6ef] hover:text-[#d4a017] transition-colors text-sm font-medium tracking-wide" href="#apropos">À propos</a>
+<a class="text-[#1a3d2b] dark:text-[#faf6ef] hover:text-[#d4a017] transition-colors text-sm font-medium tracking-wide" href="#avis">Avis</a>
+<a class="text-[#1a3d2b] dark:text-[#faf6ef] hover:text-[#d4a017] transition-colors text-sm font-medium tracking-wide" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-medium text-sm transition-all duration-300 hover:opacity-80 active:scale-95">
+                Commander maintenant
+            </button>
+</div>
+</nav>
+<!-- 2. Hero Section -->
+<section class="relative h-screen min-h-[700px] flex items-center overflow-hidden" id="accueil">
+<div class="absolute inset-0">
+<img alt="Luxury restaurant interior" class="w-full h-full object-cover" data-alt="Exquisite fine dining restaurant interior with elegant white tablecloths, soft ambient lighting, and high-end wooden decor in a sophisticated Lubumbashi setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY0YzZHoqQ7xk3CcZgUe_wd-IyYYwQzoPT8OeXfs5nmaV1zl54V-sg4oCc0LUyJvnh4TRBzhQabwKZWyLZ0Mv0PRxOtlVUnbHHJpBGxI-m32T7H-B8FxSgwfeLVqVnGhdYDOerWUJlAkFpjDpsjUueC0IutolZP7ExEPUdxjVmPVS0L6VFr7dVo52gktr79RJdD2sKfacoCK6jkIyNg-F3ESmYdmp1-Iv2X3R_Bg9y9cCgDOUxwVVNXAD3IOWFkmI-679nqohzrrW4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 bg-secondary-fixed/20 backdrop-blur-md px-4 py-2 rounded-full border border-secondary-fixed/30 mb-6 transition-all hover:scale-105">
+<span class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</span>
+<span class="text-secondary-fixed text-sm font-medium">4.0/5 · 55 avis vérifiés</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-headline text-on-primary leading-tight mb-6 -tracking-wider">
+                    Une Expérience <br/> <span class="italic text-secondary-fixed-dim">Culinaire</span> Inoubliable
+                </h1>
+<p class="text-xl text-on-primary/80 mb-10 max-w-lg leading-relaxed">
+                    Cuisine locale &amp; internationale d'exception au cœur de Lubumbashi. Savourez l'élégance dans chaque bouchée.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-8 py-4 rounded-full font-semibold text-lg hover:bg-secondary-fixed-dim transition-all active:scale-95 shadow-xl shadow-secondary/20">
+                        Réserver une table
+                    </button>
+<button class="border-2 border-on-primary text-on-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-on-primary hover:text-primary transition-all active:scale-95">
+                        Voir le menu
+                    </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-on-primary animate-bounce">
+<span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- 3. Trust Bar -->
+<section class="bg-surface-container-low h-24 flex items-center relative z-20">
+<div class="max-w-7xl mx-auto px-8 w-full flex justify-around items-center overflow-x-auto whitespace-nowrap gap-12 no-scrollbar">
+<div class="flex items-center gap-3 group transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="restaurant">restaurant</span>
+<span class="font-medium text-primary uppercase tracking-widest text-xs">Repas sur place</span>
+</div>
+<div class="flex items-center gap-3 group transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="drive_eta">drive_eta</span>
+<span class="font-medium text-primary uppercase tracking-widest text-xs">Drive disponible</span>
+</div>
+<div class="flex items-center gap-3 group transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="contactless">contactless</span>
+<span class="font-medium text-primary uppercase tracking-widest text-xs">Livraison sans contact</span>
+</div>
+</div>
+</section>
+<!-- 4. About Section -->
+<section class="py-24 bg-surface overflow-hidden" id="apropos">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-secondary-fixed/10 rounded-full blur-3xl -z-10 group-hover:bg-secondary-fixed/20 transition-all"></div>
+<img alt="Our kitchen and heritage" class="rounded-lg shadow-2xl relative z-10 w-full object-cover aspect-[4/5] transform transition-transform duration-500 group-hover:scale-[1.02]" data-alt="Modern professional kitchen with chefs meticulously preparing high-end dishes, featuring stainless steel surfaces and warm ambient culinary lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTsf9Gx7naMqpdcCcS4HY_ACQm2_1idhIRZhZx_uI7PHCedoNaVTOAV_tQToZl1TJzotIchognJG5NHICd5OJuDugggg1ALxZ507_EBmolygkIboSIF8hB3WLJ8fcoxcqMqGZ4j0RvVfT39I59Tiajw15Q50B0foJ138TUP4pW95asfDaD3DZTw8TZMVpwWn2jodh2D1i3En85ugn8wO6rt2x-iWQTjQnYIF-OFIC0-YK6azl-PrvEDoS0eaXf9y656WVZeZxwwezU"/>
+<div class="absolute -bottom-6 -right-6 bg-primary text-on-primary p-8 rounded-lg shadow-xl z-20 transition-transform group-hover:translate-x-2 group-hover:translate-y-2">
+<div class="text-4xl font-headline mb-1 italic">55+</div>
+<div class="text-xs uppercase tracking-tighter opacity-80">Avis Clients</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<span class="text-secondary font-semibold uppercase tracking-[0.3em] text-sm">Notre Histoire</span>
+<h2 class="text-5xl font-headline text-primary leading-tight">L'excellence de la table au cœur de Lubumbashi</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Depuis des années, La Bonne Fourchette s'impose comme une escale incontournable pour les gourmets de la capitale du cuivre. Notre cuisine est un pont entre les traditions ancestrales du Congo et le raffinement de la gastronomie internationale.
+                    </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Chaque plat raconte une histoire de passion, de produits frais sourcés localement et d'une maîtrise technique sans compromis.
+                    </p>
+<div class="flex items-center gap-10 py-6 border-y border-outline-variant/30 my-4">
+<div>
+<div class="text-3xl font-headline text-secondary italic">Depuis 2018</div>
+<div class="text-sm text-on-surface-variant font-medium">Service d'excellence</div>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div>
+<div class="text-3xl font-headline text-secondary italic">Griot Moderne</div>
+<div class="text-sm text-on-surface-variant font-medium">Identité unique</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold text-lg group w-fit transition-all hover:translate-x-1" href="#">
+                        En savoir plus 
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Menu Highlights -->
+<section class="py-24 bg-primary-container text-on-primary-container" id="menu">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="text-secondary-fixed-dim font-semibold uppercase tracking-[0.4em] text-xs">Le Menu Signature</span>
+<h2 class="text-5xl md:text-6xl font-headline text-white mt-4 italic">Nos Incontournables</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Dish 1 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Poulet Rôti" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Succulent roasted golden-brown chicken served with fragrant herbs and seasonal vegetables on a rustic ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc9l2aK8Ys1KLfIeEFFORVbfeUOtCtarQYiNVsNaS1baz7CooKO_J4O_dOv45SQfkcR0YWBdMaZB_SCMnKNWOTy4SDCi8NptE77uO7PIgGRNq8gNvrj6fNCCLyZ8gcyDC6lE-7NHUkM-K_2KHhmFwX_Qv_JOkPpgWOH1sbSqUirAWS3P9R4yU1Iubmt_yKMqtmLpzMY3ROntV7WdRg1IzQCJ_66G6nz9sBDH_MJdvFvxO9HXxrF9L2zR8Gt1tdaAyRcmi1ksSYADy4"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Poulet Rôti</h3>
+<span class="text-secondary-fixed font-bold">12$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Poulet fermier mariné aux herbes de la savane, doré à souhait.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+<!-- Dish 2 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Tilapia Grillé" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Perfectly grilled whole Tilapia fish garnished with fresh lemon slices and chili on a premium serving platter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBttK0vZe5_JbrtRY19yXHmnUo9tp8X5H2JNUQdtj7xZinGB_fbLLcpZY9_7WuATdPJZPNfB6XmWFPA6ME6ro5Q2gnSgTIBJPZqbcmdyttSpId5ljjYEx3wztBq94PBMOLQXZl3tFswG4KPpWdPCj9j6cRlXLkeWq4p7w-5wp_x_x-ANuiO2zps8Pnq1UEXSAO2tuuK7L9_ElfISwm_deVFFuPQR6vtEDWH9JVYCpCO4QuJ22KKyNw0JL_-9CPrNr1hQMjfF0n46xfG"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Tilapia Grillé</h3>
+<span class="text-secondary-fixed font-bold">15$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Pêche du jour, grillée au feu de bois avec sa sauce signature.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+<!-- Dish 3 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Brochettes Mixtes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Gourmet meat skewers with bell peppers and onions, glistening with savory glaze under bright restaurant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzANuCzbJV-wjAsTJwP0Evb-JXHpM7FkN4pp58vnnj4HDrnczyyqYAFGrRjfLPakDeFLKd7t7ye9EJHodFD7CG_Ic541R23Qu_zcRTaqX96533RD1l0DaKMTdFQsgZjqzIpFd8NSSZmBcAfP-vyY0HEswAE3IqVA_YrS32M7Hn3YsLdW3x7rcfEBn4aCLorqMud_3ozQGxg86NPkhdLSwDzrLZcNYocblYCv8U2Cv8MRQHGuiychcl-9sxDkMyOXdikgY9o4axmKtX"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Brochettes Mixtes</h3>
+<span class="text-secondary-fixed font-bold">10$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Duo de bœuf et chèvre, marinés façon griot moderne.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+<!-- Dish 4 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Riz à la Viande" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Traditional savory rice dish with tender braised meat and aromatic spices in a deep clay pot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAccuZwU-lFOnDfeJiOnCl8OTksRJXCNELBtOXOTP1bU76ZA6WwFHJgiE0_T8A1oteg6nmR4c7UKLrx296Qu_uXoOiYF3n3GJAbdXwM7fngHsQFpqEsB-TCBHb3v1iDf7_QZDjzfhJd7M-KDJ-eKP690CtTmg4kyjB7esihLJtvwwHx_8iXzR9IqO9wuaxsFESX_w8mR7PcWybQRTdLaVW0xNy9FZxg19bs3uSi-mnSLBeTFAa5-aXJonoAGWMVCSvNuT6e9uhO9x6x"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Riz à la Viande</h3>
+<span class="text-secondary-fixed font-bold">9$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Le grand classique réinventé, riz long grain et bœuf tendre.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+<!-- Dish 5 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Salade Fraîcheur" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Vibrant salad with mixed greens, avocado, cherry tomatoes, and a light vinaigrette in a designer bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxtdBBcjBExB3cqyQzXzturugs4ZdiZwNZdjcuDG6EVKMLnDS4TB8cSsx9QSnN9kKPUxapnzpVTNmRAzdvs6MwBCYyAVOOGeveXN370TRFA4Gn-ghYnG66NP8-grW_eSfZOAZXG8cqFCO6KcbrFMcwfd7Us7UzyNmKCIgR45QsYTBNq9AvmcVHWwwP76MXJ-yoxzSQ5EeuiZepLDNcdrlwoONRDVC8ZmoNUIt5vfEmYdiJHnc5_MUUE9-IjeXocZ2CVe1LZrX1yp5U"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Salade Fraîcheur</h3>
+<span class="text-secondary-fixed font-bold">6$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Légumes croquants du jardin et vinaigrette au miel de forêt.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+<!-- Dish 6 -->
+<div class="group relative bg-primary/30 rounded-lg overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:bg-primary/40 editorial-shadow">
+<div class="h-64 overflow-hidden">
+<img alt="Dessert du Chef" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Artistic dessert presentation featuring rich dark chocolate, gold leaf accents, and fresh seasonal berries on a black stone slab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0aszHZOZjdoiwlbc5KvdVAA4aKvYn_PNImmx3uaBE1P9vNiQ_et2rgA_CHc-QJjU8pEFOS7-K_7M9W2q2ul7dvBB_yVkITOXSR-ckm1y7vlhpvNUhFhRSHBOIwgEtXFZVGjx8ufu0hdmF-7E8BGci4oklXeDBrp3jmMc-kR-3lo7ltsbVDqgsbkyQNWnewbe04Zld76JR--JaeldrbnktNXpdkZUZUVJVxHxXZLG4FveT4PAY9hwx6AmBuqla8SzwCWUoj7ukCyY4"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline text-white">Dessert du Chef</h3>
+<span class="text-secondary-fixed font-bold">5$</span>
+</div>
+<p class="text-sm text-on-primary-container/70 mb-6">Une surprise sucrée changeante selon l'inspiration du moment.</p>
+<button class="w-full py-3 border border-on-primary-container/20 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Détails</button>
+</div>
+</div>
+</div>
+<div class="mt-20 text-center">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-12 py-5 rounded-full font-bold text-xl hover:bg-secondary-fixed-dim transition-all shadow-2xl shadow-secondary/30">
+                    Voir le menu complet
+                </button>
+</div>
+</div>
+</section>
+<!-- 6. How It Works -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-headline text-primary italic">Une Expérience en 3 Temps</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+<!-- Connector Line (Desktop Only) -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-px bg-outline-variant/30 -translate-y-1/2 z-0"></div>
+<div class="relative z-10 flex flex-col items-center text-center bg-surface-container-low px-6">
+<div class="w-20 h-20 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed text-3xl font-bold mb-6 editorial-shadow">1</div>
+<h3 class="text-xl font-headline text-primary mb-2">Choisissez</h3>
+<p class="text-on-surface-variant text-sm">Explorez notre menu raffiné et sélectionnez vos mets favoris.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center bg-surface-container-low px-6">
+<div class="w-20 h-20 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed text-3xl font-bold mb-6 editorial-shadow">2</div>
+<h3 class="text-xl font-headline text-primary mb-2">Commandez</h3>
+<p class="text-on-surface-variant text-sm">Réservez votre table ou commandez en ligne en quelques clics.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center bg-surface-container-low px-6">
+<div class="w-20 h-20 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed text-3xl font-bold mb-6 editorial-shadow">3</div>
+<h3 class="text-xl font-headline text-primary mb-2">Savourez</h3>
+<p class="text-on-surface-variant text-sm">Vivez un moment d'exception seul, en famille ou entre amis.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Google Reviews -->
+<section class="py-24 bg-surface" id="avis">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<span class="text-secondary font-semibold uppercase tracking-widest text-xs">Témoignages</span>
+<h2 class="text-5xl font-headline text-primary mt-4">Ce que disent nos hôtes</h2>
+</div>
+<a class="text-secondary font-bold flex items-center gap-2 group border-b border-secondary/20 pb-1" href="#">
+                    Lire tous les avis sur Google 
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">north_east</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="p-10 bg-surface-container rounded-lg editorial-shadow transition-transform hover:-translate-y-2">
+<div class="flex text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg italic text-primary leading-relaxed mb-8">"Un service impeccable et des saveurs authentiques. Le Tilapia est tout simplement le meilleur de Lubumbashi."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-on-secondary-fixed">RK</div>
+<div>
+<div class="font-bold text-primary">Richie Kipenge</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Client Local</div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="p-10 bg-surface-container-high rounded-lg editorial-shadow transition-transform hover:-translate-y-2 translate-y-4">
+<div class="flex text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg italic text-primary leading-relaxed mb-8">"L'ambiance est parfaite pour un dîner d'affaires. Le mélange de cuisine locale et internationale est une réussite totale."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-on-secondary-fixed">AM</div>
+<div>
+<div class="font-bold text-primary">Alice Mbaya</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Guide Touristique</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="p-10 bg-surface-container rounded-lg editorial-shadow transition-transform hover:-translate-y-2">
+<div class="flex text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="text-lg italic text-primary leading-relaxed mb-8">"Très bonne expérience. Le personnel est aux petits soins et les plats sont généreux. Je recommande vivement !"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-on-secondary-fixed">JD</div>
+<div>
+<div class="font-bold text-primary">Jean Dupont</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Visiteur</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Reservation CTA -->
+<section class="py-20 bg-[#d4a017] text-[#1b1c1a]">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<h2 class="text-5xl md:text-7xl font-headline italic mb-10">Prêt à vous régaler?</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-5 rounded-full font-bold text-lg hover:bg-on-primary-fixed-variant transition-all editorial-shadow active:scale-95" href="tel:0823222593">
+<span class="material-symbols-outlined">call</span>
+                    Appeler: 0823 222 593
+                </a>
+<a class="inline-flex items-center gap-3 bg-white text-primary px-10 py-5 rounded-full font-bold text-lg hover:bg-inverse-on-surface transition-all editorial-shadow active:scale-95" href="#">
+<span class="material-symbols-outlined">language</span>
+                    Commander en ligne
+                </a>
+</div>
+</div>
+</section>
+<!-- 9. Location & Contact -->
+<section class="py-24 bg-surface-container-low overflow-hidden" id="contact">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-surface rounded-lg overflow-hidden editorial-shadow">
+<div class="h-[400px] lg:h-auto min-h-[500px]">
+<iframe data-location="Lubumbashi" frameborder="0" height="100%" marginheight="0" marginwidth="0" scrolling="no" src="https://maps.google.com/maps?q=Lubumbashi&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="100%">
+</iframe>
+</div>
+<div class="p-12 md:p-20 flex flex-col justify-center">
+<h2 class="text-4xl font-headline text-primary mb-8 italic">Nous Trouver</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-3xl">location_on</span>
+<div>
+<h3 class="font-bold text-primary mb-1">Adresse</h3>
+<p class="text-on-surface-variant">Avenue des Restaurateurs, Centre-Ville, Lubumbashi, RDC</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-3xl">schedule</span>
+<div>
+<h3 class="font-bold text-primary mb-1">Horaires</h3>
+<p class="text-on-surface-variant">Lundi - Dimanche : 12:00 - 23:00</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-3xl">phone_in_talk</span>
+<div>
+<h3 class="font-bold text-primary mb-1">Contact</h3>
+<p class="text-on-surface-variant">+243 823 222 593<br/>contact@labonnefourchette.cd</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Footer -->
+<footer class="bg-[#1a3d2b] dark:bg-black text-[#faf6ef] w-full py-20 px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="flex flex-col">
+<div class="text-3xl font-serif text-[#d4a017] mb-6 italic">La Bonne Fourchette</div>
+<p class="text-[#faf6ef]/70 leading-relaxed max-w-xs">
+                    L'excellence gastronomique au cœur de Lubumbashi. Une table d'exception pour des moments inoubliables.
+                </p>
+</div>
+<div>
+<h4 class="font-headline text-xl text-[#d4a017] mb-6">Navigation</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="text-[#faf6ef]/70 hover:text-[#d4a017] transition-all hover:translate-x-1 inline-block" href="#accueil">Accueil</a></li>
+<li><a class="text-[#faf6ef]/70 hover:text-[#d4a017] transition-all hover:translate-x-1 inline-block" href="#menu">Menu</a></li>
+<li><a class="text-[#faf6ef]/70 hover:text-[#d4a017] transition-all hover:translate-x-1 inline-block" href="#apropos">À propos</a></li>
+<li><a class="text-[#faf6ef]/70 hover:text-[#d4a017] transition-all hover:translate-x-1 inline-block" href="#avis">Avis</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-xl text-[#d4a017] mb-6">Contact</h4>
+<ul class="flex flex-col gap-4">
+<li class="text-[#faf6ef]/70">Lubumbashi, DRC</li>
+<li class="text-[#faf6ef]/70">+243 823 222 593</li>
+<li><a class="text-[#faf6ef]/70 hover:text-[#d4a017] transition-all hover:translate-x-1 inline-block" href="#">Mentions Légales</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-xl text-[#d4a017] mb-6">Réseaux Sociaux</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-[#faf6ef]/20 rounded-full flex items-center justify-center hover:bg-[#d4a017] hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 border border-[#faf6ef]/20 rounded-full flex items-center justify-center hover:bg-[#d4a017] hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+<a class="w-10 h-10 border border-[#faf6ef]/20 rounded-full flex items-center justify-center hover:bg-[#d4a017] hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-20 pt-8 border-t border-[#faf6ef]/10 text-center text-sm text-[#faf6ef]/50">
+            © 2024 La Bonne Fourchette. Tous droits réservés. Design by Elevated Editorial.
+        </div>
+</footer>
+</body></html>
